@@ -11,7 +11,7 @@
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2400&pause=900&color=EC4899&center=true&vCenter=true&repeat=true&width=780&height=52&lines=Hey%2C+I'm+Tanishka+Khandage;Full+Stack+Developer" alt="Animated Name" />
   <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2200&pause=700&color=2DD4BF&center=true&vCenter=true&repeat=true&width=760&height=34&lines=Python+%C2%B7+C+%C2%B7+C%2B%2B+%C2%B7+Java+%C2%B7+JavaScript;HTML5+%C2%B7+CSS3+%C2%B7+React.js+%C2%B7+FastAPI;PostgreSQL+%C2%B7+MySQL+%C2%B7+SQLite;TensorFlow+%C2%B7+MediaPipe+%C2%B7+OpenCV;Git+%C2%B7+GitHub+%C2%B7+VS+Code" alt="Animated Tech Stack" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2200&pause=700&color=2DD4BF&center=true&vCenter=true&repeat=true&width=760&height=34&lines=Python+%C2%B7+C+%C2%B7+C%2B%2B+%C2%B7+Java+%C2%B7+JavaScript;HTML5+%C2%B7+CSS3+%C2%B7+React.js+%C2%B7+FastAPI" alt="Animated Tech Stack" />
 </div>
 
 <br/>
@@ -42,35 +42,21 @@
 <!--                  CENTERED TECH ARSENAL                    -->
 <!-- ========================================================= -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2400&pause=1100&color=A855F7&center=true&vCenter=true&repeat=true&width=420&height=42&lines=TECH+ARSENAL;LANGUAGES+%26+TOOLS" alt="Tech Arsenal" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2400&pause=1100&color=A855F7&center=true&vCenter=true&repeat=true&width=420&height=42&lines=TECH+ARSENAL;LANGUAGES+%26+FRAMEWORKS" alt="Tech Arsenal" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/LANGUAGES-120428?style=flat-square&color=7e22ce" alt="Languages" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/FRONTEND_%26_BACKEND-120428?style=flat-square&color=ec4899" alt="Frontend and Backend" />
+  <img src="https://img.shields.io/badge/HTML5-CSS3-120428?style=flat-square&color=ec4899" alt="HTML5 CSS3" />
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/REACT.JS-FASTAPI-120428?style=flat-square&color=06b6d4" alt="React.js FastAPI" />
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/PYTHON-C-C++-JAVA-JS-120428?style=flat-square&color=7e22ce" alt="Languages" />
   <br/><br/>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css,react,fastapi&theme=dark" alt="Languages Frontend Backend" />
+    <img src="https://skillicons.dev/icons?i=html,css,react,python,c,cpp,java,js,fastapi&theme=dark" alt="Tech Stack Icons" />
   </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/DATABASES-120428?style=flat-square&color=06b6d4" alt="Databases" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/AI_%2F_ML-120428?style=flat-square&color=a855f7" alt="AI and ML" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/TOOLS-120428?style=flat-square&color=ec4899" alt="Tools" />
-  <br/><br/>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,tensorflow,opencv,git,github,vscode&theme=dark" alt="Databases AI Tools" />
-  </a>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/MediaPipe-06b6d4?style=for-the-badge&logo=google&logoColor=ffffff" alt="MediaPipe" />
 </div>
 
 <br/>
