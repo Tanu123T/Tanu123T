@@ -1,6 +1,6 @@
 ![Header](https://capsule-render.vercel.app/api?type=waving&height=180&color=0:09090B,50:312E81,100:0891B2&text=TANISHKA%20KHANDAGE&fontColor=FFFFFF&fontSize=42&fontAlignY=40&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%2FML%20ENTHUSIAST&descAlignY=60&descSize=14)
 
-### Building ideas into reality, one commit at a time.
+### Building ideas into reality.....
 
 IT Student | Pune, India
 
