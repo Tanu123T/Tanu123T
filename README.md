@@ -1,50 +1,48 @@
-\<div align="center">
+![Header](https://capsule-render.vercel.app/api?type=waving&height=180&color=0:09090B,50:312E81,100:0891B2&text=TANISHKA%20KHANDAGE&fontColor=FFFFFF&fontSize=42&fontAlignY=40&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%2FML%20ENTHUSIAST&descAlignY=60&descSize=14)
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&height=180&color=0:09090B,50:312E81,100:0891B2&text=TANISHKA%20KHANDAGE&fontColor=FFFFFF&fontSize=42&fontAlignY=45&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%20%2F%20ML%20ENTHUSIAST&descSize=13&descAlignY=68](https://capsule-render.vercel.app/api?type=venom\&height=180\&color=0:09090B,50:312E81,100:0891B2\&text=TANISHKA%20KHANDAGE\&fontColor=FFFFFF\&fontSize=42\&fontAlignY=45\&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%20%2F%20ML%20ENTHUSIAST\&descSize=13\&descAlignY=68)" width="100%"/>
+### Building ideas into reality, one commit at a time.
 
-**Code. Create. Innovate.**
+IT Student | Pune, India
 
-[GitHub](https://github.com/Tanu123T) · Pune, India · IT Student
+---
 
-\</div>
+### TECH STACK
 
-### `01 — TECH STACK`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
+![Flask](https://img.shields.io/badge/Flask-black?style=flat-square&logo=flask)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git)
 
-\<p> \<img src="[https://skillicons.dev/icons?i=python,cpp,java,js,react,html,css,flask,fastapi,spring,postgres,mysql,sqlite,tensorflow,opencv,git,github&theme=dark](https://skillicons.dev/icons?i=python,cpp,java,js,react,html,css,flask,fastapi,spring,postgres,mysql,sqlite,tensorflow,opencv,git,github\&theme=dark)" /> \</p>
+### SELECTED PROJECTS
 
-### `02 — WHAT I'M BUILDING`
+| PROJECT | DOMAIN |
+|---|---|
+| [Abhivyakti](https://github.com/Tanu123T) | AI · Indian Sign Language |
+| [Margdarshak](https://github.com/Tanu123T) | Geospatial AI · Safety Routing |
+| [SENTRA](https://github.com/Tanu123T) | Climate Intelligence · ML |
+| [CEO Dashboard](https://github.com/Tanu123T/CEODashboard) | Full-Stack Development |
 
-| Project           | Focus                          |
-| ----------------- | ------------------------------ |
-| **Abhivyakti**    | AI • Indian Sign Language      |
-| **Margdarshak**   | Geospatial AI • Safety Routing |
-| **SENTRA**        | Climate Intelligence • ML      |
-| **CEO Dashboard** | Full-Stack • RBAC              |
-
-### `03 — EXPERIENCE & ACHIEVEMENTS`
+### EXPERIENCE & ACHIEVEMENTS
 
 - Software Development Intern — Vishwaguru Infotech
 - 1st Rank — College Hacktopia
 - Best Domain Project — CodeAmble
 - Google for Startups Buildathon 2026 — Pune City Round
 
-### `04 — GITHUB ACTIVITY`
+### GITHUB ANALYTICS
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Tanu123T&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Tanu123T&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Tanu123T\&show_icons=true\&theme=tokyonight\&hide_border=true)"/>
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Tanu123T&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Tanu123T\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
-
-\<img width="90%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Tanu123T&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Tanu123T\&theme=tokyo-night\&hide_border=true)"/>
-
-\</div>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Tanu123T&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
-\<div align="center">
+**Curious mind. Creative thinking. Technical execution.**
 
-**Curious mind. Technical vision. Endless possibilities.**
-
-
-
-\</div>
+[GitHub](https://github.com/Tanu123T)
