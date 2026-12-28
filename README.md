@@ -1,58 +1,44 @@
 
+![TANISHKA](https://capsule-render.vercel.app/api?type=venom&height=250&color=0:090014,50:4B0082,100:00C9FF&text=TANISHKA.EXE&fontColor=FFFFFF&fontSize=65&animation=twinkling&stroke=00E5FF&strokeWidth=2)
 
-\<p align="center">
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=1800&pause=700&color=22D3EE&center=true&vCenter=true&width=650&lines=HELLO%2C+WORLD!+%F0%9F%91%BE;SOFTWARE+DEVELOPER+%E2%9C%A8;AI+%2F+ML+EXPLORER+%F0%9F%A7%A0;FULL+STACK+DEVELOPER+%F0%9F%92%BB;GIRL+POWERED+BY+COFFEE+%26+CODE+%E2%98%95](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=19\&duration=1800\&pause=700\&color=22D3EE\&center=true\&vCenter=true\&width=650\&lines=HELLO%2C+WORLD!+%F0%9F%91%BE;SOFTWARE+DEVELOPER+%E2%9C%A8;AI+%2F+ML+EXPLORER+%F0%9F%A7%A0;FULL+STACK+DEVELOPER+%F0%9F%92%BB;GIRL+POWERED+BY+COFFEE+%26+CODE+%E2%98%95)" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/STATUS-ONLINE-22D3EE?style=for-the-badge&labelColor=09090B](https://img.shields.io/badge/STATUS-ONLINE-22D3EE?style=for-the-badge\&labelColor=09090B)"/>
-&#x20; \<img src="[https://img.shields.io/badge/MODE-BUILDING-8B5CF6?style=for-the-badge&labelColor=09090B](https://img.shields.io/badge/MODE-BUILDING-8B5CF6?style=for-the-badge\&labelColor=09090B)"/>
-&#x20; \<img src="[https://img.shields.io/badge/MINDSET-UNLIMITED-EC4899?style=for-the-badge&labelColor=09090B](https://img.shields.io/badge/MINDSET-UNLIMITED-EC4899?style=for-the-badge\&labelColor=09090B)"/>
-\</p>
+![Typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=1800&pause=700&color=00E5FF&center=true&vCenter=true&width=700&lines=HELLO%2C+WORLD!;GIRL+WHO+SPEAKS+IN+CODE;SOFTWARE+DEVELOPER;BUILDING+COOL+THINGS+WITH+CODE;404%3A+LIMITS+NOT+FOUND)
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Curiosity+is+my+superpower.;I+turn+coffee+into+code.;Creating.+Breaking.+Learning.+Repeating.;Not+just+using+technology.+Building+it](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=16\&duration=2500\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=600\&lines=Curiosity+is+my+superpower.;I+turn+coffee+into+code.;Creating.+Breaking.+Learning.+Repeating.;Not+just+using+technology.+Building+it)."/>
-\</p>
+![Status](https://img.shields.io/badge/STATUS-ONLINE-00E5FF?style=for-the-badge&labelColor=090014)
+![Mode](https://img.shields.io/badge/MODE-CREATING-9D4EDD?style=for-the-badge&labelColor=090014)
+![Mindset](https://img.shields.io/badge/MINDSET-UNLIMITED-FF4DAD?style=for-the-badge&labelColor=090014)
 
-### ⚡ `TECH UNIVERSE`
+### ⚡ A LITTLE ABOUT ME
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=python,cpp,c,java,js,html,css,react&theme=dark](https://skillicons.dev/icons?i=python,cpp,c,java,js,html,css,react\&theme=dark)" />
-\</p>
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=flask,fastapi,spring,nodejs,postgres,mysql,sqlite,mongodb&theme=dark](https://skillicons.dev/icons?i=flask,fastapi,spring,nodejs,postgres,mysql,sqlite,mongodb\&theme=dark)" />
-\</p>
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=tensorflow,opencv,git,github,vscode,linux,docker,postman&theme=dark](https://skillicons.dev/icons?i=tensorflow,opencv,git,github,vscode,linux,docker,postman\&theme=dark)" />
-\</p>
+Curious mind. Creative soul. Developer by choice.
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=2000&pause=600&color=22D3EE&center=true&vCenter=true&width=600&lines=LEARN+%E2%86%92+BUILD+%E2%86%92+DEBUG+%E2%86%92+REPEAT;EAT.+SLEEP.+CODE.+INNOVATE.+REPEAT](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=13\&duration=2000\&pause=600\&color=22D3EE\&center=true\&vCenter=true\&width=600\&lines=LEARN+%E2%86%92+BUILD+%E2%86%92+DEBUG+%E2%86%92+REPEAT;EAT.+SLEEP.+CODE.+INNOVATE.+REPEAT)."/>
-\</p>
+I love turning ideas into code, breaking things, fixing them, and building something better. ✨
 
----
+### 💻 MY TECH UNIVERSE
 
-### 🧬 `GITHUB MATRIX`
+![Languages](https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css&theme=dark)
 
-\<p align="center">
-\<img src="[https://github-readme-stats.vercel.app/api?username=Tanu123T&show_icons=true&hide_border=true&bg_color=080B18&title_color=A78BFA&icon_color=22D3EE&text_color=E2E8F0](https://github-readme-stats.vercel.app/api?username=Tanu123T\&show_icons=true\&hide_border=true\&bg_color=080B18\&title_color=A78BFA\&icon_color=22D3EE\&text_color=E2E8F0)" width="95%"/>
-\</p>
+![Frameworks](https://skillicons.dev/icons?i=react,flask,fastapi,spring&theme=dark)
 
-\<p align="center"> \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Tanu123T&layout=compact&hide_border=true&bg_color=080B18&title_color=A78BFA&text_color=E2E8F0](https://github-readme-stats.vercel.app/api/top-langs/?username=Tanu123T\&layout=compact\&hide_border=true\&bg_color=080B18\&title_color=A78BFA\&text_color=E2E8F0)"/> \</p>
+![Database](https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark)
 
-\<p align="center"> \<img src="[https://streak-stats.demolab.com?user=Tanu123T&theme=transparent&hide_border=true&ring=A78BFA&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=22D3EE&dates=94A3B8](https://streak-stats.demolab.com?user=Tanu123T\&theme=transparent\&hide_border=true\&ring=A78BFA\&fire=22D3EE\&currStreakLabel=A78BFA\&sideLabels=22D3EE\&dates=94A3B8)"/> \</p>
+![Tools](https://skillicons.dev/icons?i=tensorflow,opencv,git,github,vscode&theme=dark)
+
+![Tech animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=1300&pause=400&color=9D4EDD&center=true&vCenter=true&width=700&lines=PYTHON+%2F+C%2B%2B+%2F+JAVA;REACT+%2F+FASTAPI+%2F+SPRING;TENSORFLOW+%2F+OPENCV;LEARN+%E2%86%92+BUILD+%E2%86%92+DEBUG+%E2%86%92+REPEAT)
 
 ---
 
-\<p align="center">
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2500&pause=1000&color=EC4899&center=true&vCenter=true&width=650&lines=404%3A+LIMITS+NOT+FOUND.;sudo+make+it+happen.;She+believed.+She+coded.+She+built](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=17\&duration=2500\&pause=1000\&color=EC4899\&center=true\&vCenter=true\&width=650\&lines=404%3A+LIMITS+NOT+FOUND.;sudo+make+it+happen.;She+believed.+She+coded.+She+built)."/>
-\</p>
+### 📊 GITHUB MATRIX
 
-\<p align="center">
-\<a href="[https://github.com/Tanu123T](https://github.com/Tanu123T)">
-\<img src="[https://img.shields.io/badge/ENTER_MY_GITHUB-8B5CF6?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/ENTER_MY_GITHUB-8B5CF6?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Tanu123T&show_icons=true&hide_border=true&bg_color=090014&title_color=00E5FF&icon_color=FF4DAD&text_color=FFFFFF)
 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Tanu123T&layout=compact&hide_border=true&bg_color=090014&title_color=00E5FF&text_color=FFFFFF)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Tanu123T&theme=midnight-purple&hide_border=true)
+
+---
+
+![Ending](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=800&color=FF4DAD&center=true&vCenter=true&width=700&lines= sudo+make+it+happen;She+believed.+She+coded.+She+built.;SEE+YOU+IN+THE+NEXT+COMMIT.)
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:4B0082,100:00C9FF&height=120&section=footer)
