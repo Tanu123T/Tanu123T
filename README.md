@@ -1,48 +1,51 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&height=180&color=0:09090B,50:312E81,100:0891B2&text=TANISHKA%20KHANDAGE&fontColor=FFFFFF&fontSize=42&fontAlignY=40&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%2FML%20ENTHUSIAST&descAlignY=60&descSize=14)
+![Header](https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050816,30:312E81,65:7C3AED,100:06B6D4&text=TANISHKA%20KHANDAGE&fontColor=FFFFFF&fontSize=48&fontAlignY=48&animation=fadeIn&stroke=38BDF8&strokeWidth=2)
 
-### Building ideas into reality.....
-
-IT Student | Pune, India
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=700&lines=SOFTWARE+DEVELOPER;AI+%2F+ML+ENTHUSIAST;FULL+STACK+DEVELOPER;BUILDING+THE+FUTURE+WITH+CODE)
 
 ---
 
-### TECH STACK
+### `> whoami`
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
-![Flask](https://img.shields.io/badge/Flask-black?style=flat-square&logo=flask)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git)
+IT Student | Software Developer | Pune, India
 
-### SELECTED PROJECTS
+I build, experiment and turn ideas into technology.
+
+### `> tech_stack`
+
+![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=FFD43B)
+![C++](https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=cplusplus&logoColor=00599C)
+![Java](https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=009688)
+![Flask](https://img.shields.io/badge/Flask-0D1117?style=for-the-badge&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0D1117?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
+![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
+
+### `> current_builds`
 
 | PROJECT | DOMAIN |
 |---|---|
-| [Abhivyakti](https://github.com/Tanu123T) | AI · Indian Sign Language |
-| [Margdarshak](https://github.com/Tanu123T) | Geospatial AI · Safety Routing |
-| [SENTRA](https://github.com/Tanu123T) | Climate Intelligence · ML |
-| [CEO Dashboard](https://github.com/Tanu123T/CEODashboard) | Full-Stack Development |
+| Abhivyakti | AI / Sign Language |
+| Margdarshak | Geospatial / Safety |
+| SENTRA | Climate / ML |
+| CEO Dashboard | Full-Stack |
 
-### EXPERIENCE & ACHIEVEMENTS
+### `> achievements`
 
-- Software Development Intern — Vishwaguru Infotech
 - 1st Rank — College Hacktopia
 - Best Domain Project — CodeAmble
 - Google for Startups Buildathon 2026 — Pune City Round
 
-### GITHUB ANALYTICS
+### `> github_stats`
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Tanu123T&show_icons=true&theme=tokyonight&hide_border=true)
+![Stats](https://github-readme-stats.vercel.app/api?username=Tanu123T&show_icons=true&theme=tokyonight&bg_color=050816&title_color=8B5CF6&icon_color=06B6D4&text_color=CBD5E1&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Tanu123T&layout=compact&theme=tokyonight&hide_border=true)
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Tanu123T&layout=compact&theme=tokyonight&bg_color=050816&title_color=8B5CF6&text_color=CBD5E1&hide_border=true)
+
+![Activity](https://github-readme-activity-graph.vercel.app/graph?username=Tanu123T&bg_color=050816&color=8B5CF6&line=06B6D4&point=FFFFFF&hide_border=true)
 
 ---
 
-**Curious mind. Creative thinking. Technical execution.**
-
-[GitHub](https://github.com/Tanu123T)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:312E81,100:06B6D4&height=120&section=footer)
