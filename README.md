@@ -1,51 +1,58 @@
-![Header](https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050816,30:312E81,65:7C3AED,100:06B6D4&text=TANISHKA%20KHANDAGE&fontColor=FFFFFF&fontSize=48&fontAlignY=48&animation=fadeIn&stroke=38BDF8&strokeWidth=2)
 
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=700&lines=SOFTWARE+DEVELOPER;AI+%2F+ML+ENTHUSIAST;FULL+STACK+DEVELOPER;BUILDING+THE+FUTURE+WITH+CODE)
 
----
+\<p align="center">
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=1800&pause=700&color=22D3EE&center=true&vCenter=true&width=650&lines=HELLO%2C+WORLD!+%F0%9F%91%BE;SOFTWARE+DEVELOPER+%E2%9C%A8;AI+%2F+ML+EXPLORER+%F0%9F%A7%A0;FULL+STACK+DEVELOPER+%F0%9F%92%BB;GIRL+POWERED+BY+COFFEE+%26+CODE+%E2%98%95](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=19\&duration=1800\&pause=700\&color=22D3EE\&center=true\&vCenter=true\&width=650\&lines=HELLO%2C+WORLD!+%F0%9F%91%BE;SOFTWARE+DEVELOPER+%E2%9C%A8;AI+%2F+ML+EXPLORER+%F0%9F%A7%A0;FULL+STACK+DEVELOPER+%F0%9F%92%BB;GIRL+POWERED+BY+COFFEE+%26+CODE+%E2%98%95)" />
+\</p>
 
-### `> whoami`
-
-IT Student | Software Developer | Pune, India
-
-I build, experiment and turn ideas into technology.
-
-### `> tech_stack`
-
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=FFD43B)
-![C++](https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=cplusplus&logoColor=00599C)
-![Java](https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=009688)
-![Flask](https://img.shields.io/badge/Flask-0D1117?style=for-the-badge&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0D1117?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
-
-### `> current_builds`
-
-| PROJECT | DOMAIN |
-|---|---|
-| Abhivyakti | AI / Sign Language |
-| Margdarshak | Geospatial / Safety |
-| SENTRA | Climate / ML |
-| CEO Dashboard | Full-Stack |
-
-### `> achievements`
-
-- 1st Rank — College Hacktopia
-- Best Domain Project — CodeAmble
-- Google for Startups Buildathon 2026 — Pune City Round
-
-### `> github_stats`
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Tanu123T&show_icons=true&theme=tokyonight&bg_color=050816&title_color=8B5CF6&icon_color=06B6D4&text_color=CBD5E1&hide_border=true)
-
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Tanu123T&layout=compact&theme=tokyonight&bg_color=050816&title_color=8B5CF6&text_color=CBD5E1&hide_border=true)
-
-![Activity](https://github-readme-activity-graph.vercel.app/graph?username=Tanu123T&bg_color=050816&color=8B5CF6&line=06B6D4&point=FFFFFF&hide_border=true)
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/STATUS-ONLINE-22D3EE?style=for-the-badge&labelColor=09090B](https://img.shields.io/badge/STATUS-ONLINE-22D3EE?style=for-the-badge\&labelColor=09090B)"/>
+&#x20; \<img src="[https://img.shields.io/badge/MODE-BUILDING-8B5CF6?style=for-the-badge&labelColor=09090B](https://img.shields.io/badge/MODE-BUILDING-8B5CF6?style=for-the-badge\&labelColor=09090B)"/>
+&#x20; \<img src="[https://img.shields.io/badge/MINDSET-UNLIMITED-EC4899?style=for-the-badge&labelColor=09090B](https://img.shields.io/badge/MINDSET-UNLIMITED-EC4899?style=for-the-badge\&labelColor=09090B)"/>
+\</p>
 
 ---
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:312E81,100:06B6D4&height=120&section=footer)
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Curiosity+is+my+superpower.;I+turn+coffee+into+code.;Creating.+Breaking.+Learning.+Repeating.;Not+just+using+technology.+Building+it](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=16\&duration=2500\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=600\&lines=Curiosity+is+my+superpower.;I+turn+coffee+into+code.;Creating.+Breaking.+Learning.+Repeating.;Not+just+using+technology.+Building+it)."/>
+\</p>
+
+### ⚡ `TECH UNIVERSE`
+
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=python,cpp,c,java,js,html,css,react&theme=dark](https://skillicons.dev/icons?i=python,cpp,c,java,js,html,css,react\&theme=dark)" />
+\</p>
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=flask,fastapi,spring,nodejs,postgres,mysql,sqlite,mongodb&theme=dark](https://skillicons.dev/icons?i=flask,fastapi,spring,nodejs,postgres,mysql,sqlite,mongodb\&theme=dark)" />
+\</p>
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=tensorflow,opencv,git,github,vscode,linux,docker,postman&theme=dark](https://skillicons.dev/icons?i=tensorflow,opencv,git,github,vscode,linux,docker,postman\&theme=dark)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=2000&pause=600&color=22D3EE&center=true&vCenter=true&width=600&lines=LEARN+%E2%86%92+BUILD+%E2%86%92+DEBUG+%E2%86%92+REPEAT;EAT.+SLEEP.+CODE.+INNOVATE.+REPEAT](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=13\&duration=2000\&pause=600\&color=22D3EE\&center=true\&vCenter=true\&width=600\&lines=LEARN+%E2%86%92+BUILD+%E2%86%92+DEBUG+%E2%86%92+REPEAT;EAT.+SLEEP.+CODE.+INNOVATE.+REPEAT)."/>
+\</p>
+
+---
+
+### 🧬 `GITHUB MATRIX`
+
+\<p align="center">
+\<img src="[https://github-readme-stats.vercel.app/api?username=Tanu123T&show_icons=true&hide_border=true&bg_color=080B18&title_color=A78BFA&icon_color=22D3EE&text_color=E2E8F0](https://github-readme-stats.vercel.app/api?username=Tanu123T\&show_icons=true\&hide_border=true\&bg_color=080B18\&title_color=A78BFA\&icon_color=22D3EE\&text_color=E2E8F0)" width="95%"/>
+\</p>
+
+\<p align="center"> \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Tanu123T&layout=compact&hide_border=true&bg_color=080B18&title_color=A78BFA&text_color=E2E8F0](https://github-readme-stats.vercel.app/api/top-langs/?username=Tanu123T\&layout=compact\&hide_border=true\&bg_color=080B18\&title_color=A78BFA\&text_color=E2E8F0)"/> \</p>
+
+\<p align="center"> \<img src="[https://streak-stats.demolab.com?user=Tanu123T&theme=transparent&hide_border=true&ring=A78BFA&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=22D3EE&dates=94A3B8](https://streak-stats.demolab.com?user=Tanu123T\&theme=transparent\&hide_border=true\&ring=A78BFA\&fire=22D3EE\&currStreakLabel=A78BFA\&sideLabels=22D3EE\&dates=94A3B8)"/> \</p>
+
+---
+
+\<p align="center">
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2500&pause=1000&color=EC4899&center=true&vCenter=true&width=650&lines=404%3A+LIMITS+NOT+FOUND.;sudo+make+it+happen.;She+believed.+She+coded.+She+built](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=17\&duration=2500\&pause=1000\&color=EC4899\&center=true\&vCenter=true\&width=650\&lines=404%3A+LIMITS+NOT+FOUND.;sudo+make+it+happen.;She+believed.+She+coded.+She+built)."/>
+\</p>
+
+\<p align="center">
+\<a href="[https://github.com/Tanu123T](https://github.com/Tanu123T)">
+\<img src="[https://img.shields.io/badge/ENTER_MY_GITHUB-8B5CF6?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/ENTER_MY_GITHUB-8B5CF6?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+\</p>
+
