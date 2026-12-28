@@ -1,40 +1,50 @@
 <!-- ========================================================= -->
-<!--                    HERO HEADER & NAME                     -->
+<!--              VIBRANT ANIMATED WAVE HEADER                 -->
 <!-- ========================================================= -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f172a,50:1e1b4b,100:0284c7&height=160&section=header&text=TANISHKA%20KHANDAGE&fontSize=38&fontAlignY=45&animation=twinkling&fontColor=f8fafc" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:120428,35:7e22ce,70:ec4899,100:06b6d4&height=200&section=header&text=Tanishka%20Khandage&fontSize=44&fontAlignY=36&animation=twinkling&fontColor=ffffff&desc=Full%20Stack%20Developer&descAlignY=58&descSize=19&descColor=67e8f9" />
 </div>
 
+<!-- ========================================================= -->
+<!--            ANIMATED NAME & TECH TYPING BARS               -->
+<!-- ========================================================= -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2400&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=760&height=52&lines=Hey%2C+I'm+Tanishka+Khandage;Full+Stack+Developer" alt="Animated Name" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2300&pause=900&color=EC4899&center=true&vCenter=true&repeat=true&width=780&height=52&lines=Hey%2C+I'm+Tanishka+Khandage;Full+Stack+Developer" alt="Animated Name" />
+  <br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2200&pause=700&color=2DD4BF&center=true&vCenter=true&repeat=true&width=720&height=34&lines=Python+%C2%B7+C+%C2%B7+C%2B%2B+%C2%B7+Java+%C2%B7+JavaScript;HTML5+%C2%B7+CSS3+%C2%B7+React.js+%C2%B7+FastAPI;TensorFlow+%C2%B7+MediaPipe+%C2%B7+OpenCV+%C2%B7+PostgreSQL" alt="Animated Stack" />
 </div>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tanishka-khandage-87398b316/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-7e22ce?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="LinkedIn" />
   </a>
   <a href="mailto:khandagetanishka@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-0f172a?style=for-the-badge&logo=gmail&logoColor=f43f5e" alt="Gmail" />
+    <img src="https://img.shields.io/badge/Gmail-ec4899?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="Gmail" />
   </a>
 </p>
+
+<!-- ANIMATED NEON DIVIDER -->
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+</div>
 
 <br/>
 
 <!-- ========================================================= -->
-<!--              BENTO ROW 1: TERMINAL + TECH STACK           -->
+<!--         ANIMATED TERMINAL + VISUAL BENTO SECTION          -->
 <!-- ========================================================= -->
 <table width="100%">
   <tr>
-    <td width="46%" valign="top">
+    <td width="56%" valign="top">
 
-### 🖥️ `tanishka.py`
+### 👾 `whoami.py`
 
 ```python
-class Developer:
-    name = "Tanishka Khandage"
-    role = "Full Stack Developer"
+class Tanishka:
+    name      = "Tanishka Khandage"
+    role      = "Full Stack Developer"
 
-    languages = ["Python", "C", "C++", "Java", "JS"]
+    languages = ["Python", "C", "C++", "Java", "JavaScript"]
     frontend  = ["HTML5", "CSS3", "React.js"]
     backend   = ["FastAPI"]
     databases = ["PostgreSQL", "MySQL", "SQLite"]
@@ -43,23 +53,8 @@ class Developer:
 ```
 
   </td>
-  <td width="54%" valign="top">
-
-### ⚡ Tech Arsenal
-
-**Languages**  
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js&theme=dark" height="36" />
-
-**Frontend & Backend**  
-<img src="https://skillicons.dev/icons?i=html,css,react,fastapi&theme=dark" height="36" />
-
-**Databases & Tools**  
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,git,github,vscode&theme=dark" height="36" />
-
-**AI / Machine Learning**  
-<img src="https://skillicons.dev/icons?i=tensorflow,opencv&theme=dark" height="36" />
-<img src="https://img.shields.io/badge/MediaPipe-0f172a?style=for-the-badge&logo=google&logoColor=38bdf8" height="36" />
-
+  <td width="44%" align="center" valign="middle">
+    <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f87bd2.gif" width="260" alt="Animated Coder" />
   </td>
   </tr>
 </table>
@@ -67,22 +62,58 @@ class Developer:
 <br/>
 
 <!-- ========================================================= -->
-<!--             BENTO ROW 2: YEARLY CONTRIBUTIONS             -->
+<!--               ANIMATED TECH ARSENAL GRID                  -->
 <!-- ========================================================= -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1200&color=A855F7&center=true&vCenter=true&repeat=true&width=420&height=40&lines=%E2%9A%A1+TECH+ARSENAL;%F0%9F%9A%80+CORE+STACK" alt="Tech Arsenal Header" />
+</div>
+
 <table width="100%">
   <tr>
-    <td width="38%" align="center" valign="middle">
-      <img src="https://streak-stats.demolab.com?user=Tanu123T&hide_current_streak=true&hide_longest_streak=true&hide_border=true&background=0d1117&stroke=1e293b&ring=38bdf8&fire=38bdf8&sideLabels=cbd5e1&sideNums=f8fafc" width="100%" alt="Total Contributions" />
+    <td width="50%" align="center" valign="top">
+      <br/>
+      <b>💻 Languages</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js&theme=dark" />
+      <br/><br/>
+      <b>🎨 Frontend &nbsp;|&nbsp; ⚙️ Backend</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=html,css,react,fastapi&theme=dark" />
+      <br/><br/>
     </td>
-    <td width="62%" align="center" valign="middle">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tanu123T&theme=tokyonight" width="100%" alt="Yearly Contributions" />
+    <td width="50%" align="center" valign="top">
+      <br/>
+      <b>🗄️ Databases</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" />
+      <br/><br/>
+      <b>🤖 AI / ML &nbsp;|&nbsp; 🛠️ Tools</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=tensorflow,opencv,git,github,vscode&theme=dark" />
+      <br/><br/>
+      <img src="https://img.shields.io/badge/MediaPipe-06b6d4?style=for-the-badge&logo=google&logoColor=white" />
+      <br/><br/>
     </td>
   </tr>
 </table>
 
+<br/>
+
+<!-- ANIMATED NEON DIVIDER -->
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+</div>
+
+<br/>
+
 <!-- ========================================================= -->
-<!--                      ANIMATED FOOTER                      -->
+<!--              YEARLY CONTRIBUTION GRAPH CARD               -->
 <!-- ========================================================= -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:1e1b4b,100:0f172a&height=100&section=footer&animation=twinkling" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tanu123T&theme=synthwave" width="92%" alt="Yearly GitHub Contributions" />
+</div>
+
+<br/>
+
+<!-- ========================================================= -->
+<!--                 ANIMATED WAVE FOOTER                      -->
+<!-- ========================================================= -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,35:ec4899,70:7e22ce,100:120428&height=110&section=footer&animation=twinkling" />
 </div>
