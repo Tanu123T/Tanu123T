@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=2500&pause=1000&color=F8FAFC&center=true&vCenter=true&repeat=true&width=820&height=65&lines=Hey%2C+I'm+Tanishka+Khandage;Backend+%26+AI+Developer" alt="Animated Name" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=2500&pause=1000&color=F8FAFC&center=true&vCenter=true&repeat=true&width=820&height=65&lines=Hey%2C+I'm+Tanishka+Khandage;Full+Stack+Developer" alt="Animated Name" />
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2400&pause=800&color=38BDF8&center=true&vCenter=true&repeat=true&width=700&height=36&lines=Python+%C2%B7+FastAPI+%C2%B7+React.js+%C2%B7+PostgreSQL;TensorFlow+%C2%B7+MediaPipe+%C2%B7+OpenCV" alt="Animated Stack" />
 </div>
